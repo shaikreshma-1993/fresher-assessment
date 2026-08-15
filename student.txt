@@ -1,3 +1,4 @@
-Name: Shaik Reshma
-Team: DevOps
-Training: Git and GitHub
+echo "Extra line for testing" >> student.txt
+git add student.txt
+git commit -m "Updated student.txt with extra line"
+
